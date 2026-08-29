@@ -1,5 +1,7 @@
 # Troubleshooting und FAQ
 
+[English](Troubleshooting-und-FAQ) · [Deutsch](Troubleshooting-und-FAQ-de) · [Languages](Languages)
+
 ## Die Vorschau ist leer
 
 Quelle aktualisieren, Berechtigungen prüfen und sicherstellen, dass Monitor

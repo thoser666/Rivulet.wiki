@@ -1,5 +1,7 @@
 # macOS
 
+[English](macOS) · [Deutsch](macOS-de) · [Languages](Languages)
+
 ## Berechtigungen
 
 In den Systemeinstellungen unter Datenschutz & Sicherheit Zugriff auf

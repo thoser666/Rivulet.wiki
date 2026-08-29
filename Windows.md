@@ -1,5 +1,7 @@
 # Windows
 
+[English](Windows) · [Deutsch](Windows-de) · [Languages](Languages)
+
 ## Capture
 
 Erlaube Bildschirmaufnahme und Mikrofonzugriff. Für Game Capture probiert

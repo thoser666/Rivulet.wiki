@@ -1,5 +1,7 @@
 # Aufnahme-Anleitung
 
+[English](Aufnahme-Anleitung) · [Deutsch](Aufnahme-Anleitung-de) · [Languages](Languages)
+
 ## Quelle wählen
 
 Im Bereich **Record** stehen je nach Plattform Monitor-, Fenster-, Regions- und

@@ -1,5 +1,7 @@
 # Linux
 
+[English](Linux) · [Deutsch](Linux-de) · [Languages](Languages)
+
 ## Capture
 
 Unter Wayland werden Portal- und PipeWire-Berechtigungen benötigt. Unter X11

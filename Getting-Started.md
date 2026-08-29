@@ -1,5 +1,7 @@
 # Getting Started
 
+[English](Getting-Started) · [Deutsch](Getting-Started-de) · [Languages](Languages)
+
 ## Installation
 
 Lade das passende Paket aus den [Releases](https://github.com/thoser666/Rivulet/releases):

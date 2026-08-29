@@ -1,5 +1,7 @@
 # Streaming
 
+[English](Streaming) · [Deutsch](Streaming-de) · [Languages](Languages)
+
 ## Plattform einrichten
 
 Öffne **Stream** und wähle Twitch, YouTube, Kick oder Custom. Trage den
