@@ -67,3 +67,6 @@ For a binary-level spot check you can unpack a downloaded MSI locally with
   Discord is not running or the client ID is empty.
 - Never paste your stream key, OAuth tokens, or application secrets into wiki
   pages, screenshots, or logs.
+
+Problems? See [Discord-Troubleshooting](Discord-Troubleshooting) — symptom-based
+diagnosis with the exact log lines to look for.

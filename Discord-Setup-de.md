@@ -69,3 +69,6 @@ extrahierten `discord/`-Dateien mit den GitHub-Release-Assets vergleichen.
   normal, auch wenn Discord nicht läuft oder die Client-ID leer ist.
 - Füge niemals Stream-Keys, OAuth-Tokens oder Anwendungs-Geheimnisse in
   Wiki-Seiten, Screenshots oder Logs ein.
+
+Probleme? Siehe [Discord-Troubleshooting](Discord-Troubleshooting-de) —
+symptombasierte Diagnose mit den exakten Log-Zeilen.
