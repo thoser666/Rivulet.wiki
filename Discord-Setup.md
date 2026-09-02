@@ -44,6 +44,10 @@ For a binary-level spot check you can unpack a downloaded MSI locally with
 
 ## One-time setup
 
+Rivulet ships the official Discord application id and logo as defaults — the
+status works out of the box and **no portal account is required**. The steps
+below are only needed for **custom branding** (your own app name/artwork):
+
 1. Create (or open) your Discord application in the
    [Developer Portal](https://discord.com/developers/applications) and copy its
    **Application ID**.
@@ -52,8 +56,9 @@ For a binary-level spot check you can unpack a downloaded MSI locally with
    - **Rich Presence → Art Assets** ← `rivulet-rich-presence-1024.png`, asset
      name `rivulet_logo`
 3. In Rivulet open **Settings → Discord Rich Presence**, paste the
-   **Application ID**, keep the art asset key `rivulet_logo`, and enable the
-   adapter. The setting is validated and persisted immediately.
+   **Application ID**, set your own art asset key, and enable the
+   adapter. The setting is validated and persisted immediately (clearing the
+   client ID restores the official defaults).
 4. The Stream view shows the connection state and offers a **reconnect**
    button if the handshake was not accepted — no app restart needed.
 

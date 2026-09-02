@@ -44,6 +44,11 @@ extrahierten `discord/`-Dateien mit den GitHub-Release-Assets vergleichen.
 
 ## Einmalige Einrichtung
 
+Rivulet liefert die offizielle Discord-Anwendungs-ID und das Logo als Defaults
+mit — der Status funktioniert sofort und **es ist kein Portal-Konto nötig**.
+Die folgenden Schritte brauchst du nur für **eigenes Branding** (eigener
+App-Name/eigenes Artwork):
+
 1. Lege (oder öffne) deine Discord-Anwendung im
    [Developer Portal](https://discord.com/developers/applications) und kopiere
    die **Application ID**.
@@ -52,8 +57,9 @@ extrahierten `discord/`-Dateien mit den GitHub-Release-Assets vergleichen.
    - **Rich Presence → Art Assets** ← `rivulet-rich-presence-1024.png`, Asset-
      Name `rivulet_logo`
 3. Öffne in Rivulet **Einstellungen → Discord Rich Presence**, trage die
-   **Application ID** ein, lasse den Asset-Key `rivulet_logo` stehen und
-   aktiviere den Adapter. Die Einstellung wird sofort geprüft und gespeichert.
+   **Application ID** ein, setze deinen eigenen Asset-Key und
+   aktiviere den Adapter. Die Einstellung wird sofort geprüft und gespeichert
+   (ein leeres Client-ID-Feld stellt die offiziellen Defaults wieder her).
 4. Der Stream-Bereich zeigt den Verbindungsstatus und bietet bei
    nicht akzeptiertem Handshake einen **Erneut verbinden**-Button — ohne
    Neustart der App.
