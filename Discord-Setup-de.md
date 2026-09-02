@@ -62,7 +62,10 @@ App-Name/eigenes Artwork):
    (ein leeres Client-ID-Feld stellt die offiziellen Defaults wieder her).
    Muss sich die offizielle Application-ID ändern, bringt ein Rivulet-Update
    den neuen Default automatisch mit — das Update selbst ist der Rollout;
-   eigene IDs in den Einstellungen bleiben unangetastet.
+   eigene IDs in den Einstellungen bleiben unangetastet. Die vollständige
+   Wechsel-Prozedur (Portal-Vorbereitung, Code-Bump, Release-Notes-Text,
+   Verifikation) steht als versioniertes Runbook in
+   [docs/activity-status.md → Runbook: rotating the official application id](https://github.com/thoser666/Rivulet/blob/develop/docs/activity-status.md#runbook-rotating-the-official-application-id).
 4. Der Stream-Bereich zeigt den Verbindungsstatus und bietet bei
    nicht akzeptiertem Handshake einen **Erneut verbinden**-Button — ohne
    Neustart der App.

@@ -61,6 +61,9 @@ below are only needed for **custom branding** (your own app name/artwork):
    client ID restores the official defaults). If the official application id
    ever has to change, a Rivulet update ships the new default automatically
    — the update itself is the rollout; custom IDs in Settings stay untouched.
+   The complete rotation procedure (portal prep, code bump, release-notes
+   text, verification) is the versioned runbook in
+   [docs/activity-status.md → Runbook: rotating the official application id](https://github.com/thoser666/Rivulet/blob/develop/docs/activity-status.md#runbook-rotating-the-official-application-id).
 4. The Stream view shows the connection state and offers a **reconnect**
    button if the handshake was not accepted — no app restart needed.
 
