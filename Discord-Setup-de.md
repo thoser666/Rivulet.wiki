@@ -60,6 +60,9 @@ App-Name/eigenes Artwork):
    **Application ID** ein, setze deinen eigenen Asset-Key und
    aktiviere den Adapter. Die Einstellung wird sofort geprüft und gespeichert
    (ein leeres Client-ID-Feld stellt die offiziellen Defaults wieder her).
+   Muss sich die offizielle Application-ID ändern, bringt ein Rivulet-Update
+   den neuen Default automatisch mit — das Update selbst ist der Rollout;
+   eigene IDs in den Einstellungen bleiben unangetastet.
 4. Der Stream-Bereich zeigt den Verbindungsstatus und bietet bei
    nicht akzeptiertem Handshake einen **Erneut verbinden**-Button — ohne
    Neustart der App.

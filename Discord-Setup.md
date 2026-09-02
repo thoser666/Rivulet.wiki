@@ -58,7 +58,9 @@ below are only needed for **custom branding** (your own app name/artwork):
 3. In Rivulet open **Settings → Discord Rich Presence**, paste the
    **Application ID**, set your own art asset key, and enable the
    adapter. The setting is validated and persisted immediately (clearing the
-   client ID restores the official defaults).
+   client ID restores the official defaults). If the official application id
+   ever has to change, a Rivulet update ships the new default automatically
+   — the update itself is the rollout; custom IDs in Settings stay untouched.
 4. The Stream view shows the connection state and offers a **reconnect**
    button if the handshake was not accepted — no app restart needed.
 
