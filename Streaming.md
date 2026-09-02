@@ -20,6 +20,9 @@ Repository oder in Screenshots gelangen.
 Mehrere Ziele können unabhängig überwacht werden. Ein Fehler bei einem Ziel
 sollte andere Ziele nicht stoppen.
 
+Verwandt: [Discord-Setup](Discord-Setup) — Rich-Presence-Status mit den im
+Installationsordner mitgelieferten `discord/`-Dateien.
+
 ## Low-Latency-Protokolle
 
 SRT/RIST und WHIP/WebRTC befinden sich in der Integrationsphase. Die jeweiligen

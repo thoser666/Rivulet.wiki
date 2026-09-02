@@ -13,3 +13,6 @@ speichere den Stream-Key ausschließlich in der Anwendung.
   in der [versionierten Streaming-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/m3-streaming-quality-gate.md).
 
 Stream-Keys niemals in Wiki-Seiten, Screenshots oder öffentlichen Logs teilen.
+
+Verwandt: [Discord-Setup](Discord-Setup-de) — Rich-Presence-Status mit den im
+Installationsordner mitgelieferten `discord/`-Dateien.

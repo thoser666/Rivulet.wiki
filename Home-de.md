@@ -18,6 +18,7 @@ für Bildschirmaufnahmen und Live-Streaming.
 - [Getting Started / Erste Schritte](Getting-Started-de)
 - [Aufnahme-Anleitung](Aufnahme-Anleitung-de)
 - [Streaming](Streaming-de)
+- [Discord-Setup](Discord-Setup-de)
 - [Troubleshooting und FAQ](Troubleshooting-und-FAQ-de)
 - [Windows](Windows-de) · [Linux](Linux-de) · [macOS](macOS-de)
 
