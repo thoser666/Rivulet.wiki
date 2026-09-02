@@ -30,6 +30,18 @@ Contents:
 The same three files are also attached to every GitHub release as standalone
 downloads.
 
+## Automated verification in CI
+
+The bundled files are not a one-off promise: every CI run executes the
+integration test `installers_ship_discord_assets_and_docs`, which fails the
+build if any installer script stops staging the `discord/` folder or the
+release workflow stops attaching the three files. The image assets themselves
+are additionally covered by the generated-assets drift check.
+
+For a binary-level spot check you can unpack a downloaded MSI locally with
+`msiexec /a <installer.msi> TARGETDIR=<folder> /qn` and compare the extracted
+`discord/` files against the GitHub release assets.
+
 ## One-time setup
 
 1. Create (or open) your Discord application in the

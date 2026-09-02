@@ -30,6 +30,18 @@ Inhalt:
 Dieselben drei Dateien hängen zusätzlich als eigenständige Downloads an jedem
 GitHub-Release.
 
+## Automatische Verifizierung in CI
+
+Die mitgelieferten Dateien sind kein Einmalversprechen: Jeder CI-Lauf führt
+den Integrationstest `installers_ship_discord_assets_and_docs` aus, der den
+Build fehlschlagen lässt, sobald ein Installerskript den `discord/`-Ordner
+nicht mehr mitliefert oder das Release-Workflow die drei Dateien nicht mehr
+anhängt. Die Bilder deckt zusätzlich der Generated-Assets-Drift-Check ab.
+
+Für eine Prüfung auf Binärebene kannst du eine heruntergeladene MSI lokal
+entpacken: `msiexec /a <installer.msi> TARGETDIR=<ordner> /qn` — danach die
+extrahierten `discord/`-Dateien mit den GitHub-Release-Assets vergleichen.
+
 ## Einmalige Einrichtung
 
 1. Lege (oder öffne) deine Discord-Anwendung im
