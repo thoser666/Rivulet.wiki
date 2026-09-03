@@ -21,6 +21,7 @@ für Bildschirmaufnahmen und Live-Streaming.
 - [Discord-Setup](Discord-Setup-de)
 - [Discord-Troubleshooting](Discord-Troubleshooting-de)
 - [Troubleshooting und FAQ](Troubleshooting-und-FAQ-de)
+- [Development Workflow](Development-Workflow-de)
 - [Windows](Windows-de) · [Linux](Linux-de) · [macOS](macOS-de)
 
 Die ausführliche, versionsgebundene [Bedienungsanleitung](https://github.com/thoser666/Rivulet/blob/develop/docs/user-guide.md)

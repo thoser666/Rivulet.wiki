@@ -21,6 +21,7 @@ Anwendung für Bildschirmaufnahmen und Live-Streaming.
 - [Discord-Setup](Discord-Setup)
 - [Discord-Troubleshooting](Discord-Troubleshooting)
 - [Troubleshooting und FAQ](Troubleshooting-und-FAQ)
+- [Development Workflow](Development-Workflow)
 - [Windows](Windows)
 - [Linux](Linux)
 - [macOS](macOS)
