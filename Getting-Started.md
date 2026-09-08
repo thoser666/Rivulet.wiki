@@ -1,6 +1,6 @@
 # Getting Started
 
-[English](Getting-Started) · [Deutsch](Getting-Started-de) · [Languages](Languages)
+[English](Getting-Started) · [Deutsch](Getting-Started-de) · [Español](Getting-Started-es) · [Languages](Languages)
 
 ## Installation
 

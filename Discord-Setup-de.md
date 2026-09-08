@@ -1,6 +1,6 @@
 # Discord-Setup
 
-[English](Discord-Setup) · **Deutsch** · [Startseite](Home-de)
+[English](Discord-Setup) · **Deutsch** · [Español](Discord-Setup-es) · [Startseite](Home-de)
 
 Rivulet kann deinen Aufnahme-/Streaming-Status als **Discord Rich Presence**
 anzeigen („Rivulet — Aufnahme", „Rivulet — Streamt", …). Diese Seite zeigt, wo

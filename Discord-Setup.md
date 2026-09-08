@@ -1,6 +1,6 @@
 # Discord-Setup
 
-[English](Discord-Setup) · [Deutsch](Discord-Setup-de) · [Languages](Languages)
+[English](Discord-Setup) · [Deutsch](Discord-Setup-de) · [Español](Discord-Setup-es) · [Languages](Languages)
 
 Rivulet can show your recording/streaming status as a **Discord Rich Presence**
 ("Rivulet — Recording", "Rivulet — Streaming", …). This page shows where to find

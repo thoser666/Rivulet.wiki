@@ -1,6 +1,6 @@
 # Linux
 
-[English](Linux) · [Deutsch](Linux-de) · [Languages](Languages)
+[English](Linux) · [Deutsch](Linux-de) · [Español](Linux-es) · [Languages](Languages)
 
 ## Capture
 

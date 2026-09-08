@@ -1,6 +1,6 @@
 # Troubleshooting und FAQ
 
-[English](Troubleshooting-und-FAQ) · **Deutsch** · [Startseite](Home-de)
+[English](Troubleshooting-und-FAQ) · **Deutsch** · [Español](Troubleshooting-und-FAQ-es) · [Startseite](Home-de)
 
 ## Leere Vorschau oder keine MP4
 

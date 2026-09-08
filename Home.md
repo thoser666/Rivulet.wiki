@@ -1,6 +1,6 @@
 # Rivulet Wiki
 
-**Language / Sprache:** English · [Deutsch](Home-de) · [Languages / Sprachen](Languages)
+**Language / Sprache:** English · [Deutsch](Home-de) · [Español](Home-es) · [Languages / Sprachen](Languages)
 
 Willkommen im Rivulet-Wiki. Rivulet ist eine moderne, plattformübergreifende
 Anwendung für Bildschirmaufnahmen und Live-Streaming.
@@ -37,6 +37,19 @@ Anwendung für Bildschirmaufnahmen und Live-Streaming.
 - [Troubleshooting und FAQ](Troubleshooting-und-FAQ-de)
 - [Windows](Windows-de) · [Linux](Linux-de) · [macOS](macOS-de)
 - [Sprachen / Languages](Languages)
+
+
+## Español
+
+- [Página de inicio](Home-es)
+- [Primeros pasos](Getting-Started-es)
+- [Guía de grabación](Aufnahme-Anleitung-es)
+- [Streaming](Streaming-es)
+- [Discord-Setup](Discord-Setup-es)
+- [Discord-Troubleshooting](Discord-Troubleshooting-es)
+- [Troubleshooting y FAQ](Troubleshooting-und-FAQ-es)
+- [Windows](Windows-es) · [Linux](Linux-es) · [macOS](macOS-es)
+- [Idiomas / Languages](Languages)
 
 ## Kanonische Dokumentation
 

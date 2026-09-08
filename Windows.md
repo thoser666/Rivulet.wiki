@@ -1,6 +1,6 @@
 # Windows
 
-[English](Windows) · [Deutsch](Windows-de) · [Languages](Languages)
+[English](Windows) · [Deutsch](Windows-de) · [Español](Windows-es) · [Languages](Languages)
 
 ## Capture
 

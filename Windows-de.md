@@ -1,6 +1,6 @@
 # Windows
 
-[English](Windows) · **Deutsch** · [Startseite](Home-de)
+[English](Windows) · **Deutsch** · [Español](Windows-es) · [Startseite](Home-de)
 
 Installiere das MSI aus den [Releases](https://github.com/thoser666/Rivulet/releases)
 und erlaube Bildschirmaufnahme sowie Mikrofonzugriff. Für Game Capture werden

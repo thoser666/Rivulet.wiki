@@ -1,18 +1,19 @@
 # Languages / Sprachen
 
 Rivulet-Wiki-Seiten sollen international nutzbar sein. Die kanonische Sprache
-für neue Inhalte ist **English**; eine deutsche Übersetzung wird angeboten, wenn
-sie gepflegt werden kann.
+für neue Inhalte ist **English**; Übersetzungen (Deutsch, Español) werden
+angeboten, wenn sie gepflegt werden können.
 
 ## Language switch
 
 - [English](Home)
 - [Deutsch](Home-de)
+- [Español](Home-es)
 
 Jede Seite muss am Anfang einen Sprachumschalter enthalten:
 
 ```markdown
-[English](Page) · [Deutsch](Page-de)
+[English](Page) · [Deutsch](Page-de) · [Español](Page-es)
 ```
 
 Links zwischen übersetzten Seiten müssen auf die jeweilige Sprachversion zeigen.

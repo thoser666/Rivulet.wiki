@@ -1,6 +1,6 @@
 # Linux
 
-[English](Linux) · **Deutsch** · [Startseite](Home-de)
+[English](Linux) · **Deutsch** · [Español](Linux-es) · [Startseite](Home-de)
 
 Unter Wayland benötigt Rivulet die Bildschirmfreigabe über das Desktop-Portal
 und PipeWire. Unter X11 müssen X-Server und die Capture-Abhängigkeiten verfügbar

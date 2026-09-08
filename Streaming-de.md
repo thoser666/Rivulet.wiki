@@ -1,6 +1,6 @@
 # Streaming
 
-[English](Streaming) · **Deutsch** · [Startseite](Home-de)
+[English](Streaming) · **Deutsch** · [Español](Streaming-es) · [Startseite](Home-de)
 
 Rivulet unterstützt RTMPS-Ziele für Twitch, YouTube, Kick und benutzerdefinierte
 Server. Wähle im **Stream**-Bereich ein Preset, trage die Ingest-URL ein und

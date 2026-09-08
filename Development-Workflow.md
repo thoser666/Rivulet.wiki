@@ -1,6 +1,6 @@
 # Development Workflow
 
-[English](Development-Workflow) · [Deutsch](Development-Workflow-de)
+[English](Development-Workflow) · [Deutsch](Development-Workflow-de) · [Español](Development-Workflow-es)
 
 This page describes how Rivulet development is organized and, in particular,
 how the **local pre-push hook** protects `develop` from broken pushes. The

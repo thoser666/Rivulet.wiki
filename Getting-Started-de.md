@@ -1,6 +1,6 @@
 # Erste Schritte
 
-[English](Getting-Started) · **Deutsch** · [Startseite](Home-de)
+[English](Getting-Started) · **Deutsch** · [Español](Getting-Started-es) · [Startseite](Home-de)
 
 ## Installation
 

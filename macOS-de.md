@@ -1,6 +1,6 @@
 # macOS
 
-[English](macOS) · **Deutsch** · [Startseite](Home-de)
+[English](macOS) · **Deutsch** · [Español](macOS-es) · [Startseite](Home-de)
 
 Installiere das DMG aus den [Releases](https://github.com/thoser666/Rivulet/releases)
 und erteile Rivulet in den Systemeinstellungen Zugriff auf Bildschirmaufnahme und

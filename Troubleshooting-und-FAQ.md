@@ -1,6 +1,6 @@
 # Troubleshooting und FAQ
 
-[English](Troubleshooting-und-FAQ) · [Deutsch](Troubleshooting-und-FAQ-de) · [Languages](Languages)
+[English](Troubleshooting-und-FAQ) · [Deutsch](Troubleshooting-und-FAQ-de) · [Español](Troubleshooting-und-FAQ-es) · [Languages](Languages)
 
 ## Die Vorschau ist leer
 

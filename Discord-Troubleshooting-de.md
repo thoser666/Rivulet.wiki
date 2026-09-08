@@ -1,6 +1,6 @@
 # Discord-Troubleshooting
 
-[English](Discord-Troubleshooting) · **Deutsch** · [Startseite](Home-de)
+[English](Discord-Troubleshooting) · **Deutsch** · [Español](Discord-Troubleshooting-es) · [Startseite](Home-de)
 
 Dein Discord-Status erscheint nicht, sieht falsch aus oder die Verbindung
 bricht immer wieder ab? Arbeite die Symptome unten durch — jede Diagnose

@@ -1,6 +1,6 @@
 # Development-Workflow
 
-[English](Development-Workflow) · [Deutsch](Development-Workflow-de)
+[English](Development-Workflow) · [Deutsch](Development-Workflow-de) · [Español](Development-Workflow-es)
 
 Diese Seite beschreibt, wie die Rivulet-Entwicklung organisiert ist — und
 insbesondere, wie der **lokale Pre-Push-Hook** den `develop`-Branch vor

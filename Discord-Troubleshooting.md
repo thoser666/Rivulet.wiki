@@ -1,6 +1,6 @@
 # Discord-Troubleshooting
 
-[English](Discord-Troubleshooting) · [Deutsch](Discord-Troubleshooting-de) · [Languages](Languages)
+[English](Discord-Troubleshooting) · [Deutsch](Discord-Troubleshooting-de) · [Español](Discord-Troubleshooting-es) · [Languages](Languages)
 
 Your Discord status does not appear, looks wrong, or the connection keeps
 failing? Work through the symptoms below — every diagnosis needs only the

@@ -1,6 +1,6 @@
 # macOS
 
-[English](macOS) · [Deutsch](macOS-de) · [Languages](Languages)
+[English](macOS) · [Deutsch](macOS-de) · [Español](macOS-es) · [Languages](Languages)
 
 ## Berechtigungen
 

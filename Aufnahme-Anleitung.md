@@ -1,6 +1,6 @@
 # Aufnahme-Anleitung
 
-[English](Aufnahme-Anleitung) · [Deutsch](Aufnahme-Anleitung-de) · [Languages](Languages)
+[English](Aufnahme-Anleitung) · [Deutsch](Aufnahme-Anleitung-de) · [Español](Aufnahme-Anleitung-es) · [Languages](Languages)
 
 ## Quelle wählen
 

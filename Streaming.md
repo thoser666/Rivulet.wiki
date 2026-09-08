@@ -1,6 +1,6 @@
 # Streaming
 
-[English](Streaming) · [Deutsch](Streaming-de) · [Languages](Languages)
+[English](Streaming) · [Deutsch](Streaming-de) · [Español](Streaming-es) · [Languages](Languages)
 
 ## Plattform einrichten
 
