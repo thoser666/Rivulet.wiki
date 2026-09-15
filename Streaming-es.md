@@ -20,6 +20,32 @@ wiki, al repositorio ni a capturas de pantalla.
 Se pueden supervisar varios destinos de forma independiente. Un error en un
 destino no debería detener los demás.
 
+## Chat y alertas
+
+La pestaña Stream aloja el **dock de chat combinado** (columna izquierda).
+Gestiona una cuenta por plataforma - Twitch, Kick, YouTube - y muestra los
+mensajes de todas las plataformas conectadas en la misma lista, cada linea
+con su insignia (`[Twitch]`, `[Kick]`, `[YouTube]`). Un envío llega a todas
+las cuentas capaces a la vez; los destinos rechazados se nombran, nada
+falla en silencio. Las respuestas se dirigen a la plataforma del mensaje
+original.
+
+**Los tokens se quedan fuera**: el token introducido va directo a la
+bóveda de credenciales del sistema operativo (Administrador de credenciales
+de Windows, kernel keyutils en Linux, Llavero de macOS). La lista de cuentas
+y el archivo de configuracion solo contienen plataforma y canal - el token
+se lee de la bóveda al conectar. Al eliminar una cuenta se borra también su
+entrada en la bóveda.
+
+Los eventos de interacción capturados (follows, subs, donaciones, raids)
+aparecen en la misma lista y además en el **dock de alertas combinado**
+junto al chat - una lista en vivo para todas las plataformas. Detalles: la
+documentacion versionada del
+[dock de chat](https://github.com/thoser666/Rivulet/blob/develop/docs/twitch-chat.md)
+y de la
+[ingesta de alertas](https://github.com/thoser666/Rivulet/blob/develop/docs/alerts-ingest.md).
+
+Last reviewed: 2026-09-15
 Relacionado: [Discord-Setup](Discord-Setup-es) — estado de Rich Presence con
 los archivos `discord/` incluidos en la carpeta de instalación.
 

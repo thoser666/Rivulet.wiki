@@ -38,4 +38,5 @@ Los bloques de crash empiezan con `===== RIVULET CRASH =====`.
 
 Adjunta versión, sistema operativo, pasos reproducibles y logs anonimizados.
 Elimina antes claves de stream, tokens, rutas privadas y títulos de ventana
-personales.
+personales (los tokens de chat están en la bóveda del sistema y nunca aparecen
+en los logs).

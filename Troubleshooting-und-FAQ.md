@@ -37,4 +37,5 @@ Crash-Blöcke beginnen mit `===== RIVULET CRASH =====`.
 
 Version, Betriebssystem, reproduzierbare Schritte und anonymisierte Logs
 beifügen. Stream-Keys, Tokens, private Pfade und persönliche Fenster-Titel
-vorher entfernen.
+vorher entfernen (Chat-Tokens liegen im System-Tresor und sind in Logs
+ohnehin nicht enthalten).

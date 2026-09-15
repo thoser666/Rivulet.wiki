@@ -14,5 +14,31 @@ speichere den Stream-Key ausschließlich in der Anwendung.
 
 Stream-Keys niemals in Wiki-Seiten, Screenshots oder öffentlichen Logs teilen.
 
+## Chat & Alerts
+
+Der Stream-Bereich hostet das **kombinierte Chat-Dock** (linke Spalte). Es
+verwaltet je ein Konto pro Plattform - Twitch, Kick, YouTube - und zeigt die
+Nachrichten aller verbundenen Plattformen in derselben Liste an, jede Zeile
+mit Badge (`[Twitch]`, `[Kick]`, `[YouTube]`). Ein Senden geht an alle
+sendefähigen Konten gleichzeitig; abgelehnte Ziele werden namentlich
+gemeldet, nichts scheitert still. Antworten werden zur Plattform der
+ursprünglichen Nachricht geroutet.
+
+**Tokens bleiben draußen**: Der eingegebene Token wandert direkt in den
+Betriebssystem-Tresor (Windows-Anmeldeinformationsverwaltung, Kernel-keyutils
+unter Linux, macOS-Schlüsselbund). Kontenliste und Konfigurationsdatei
+enthalten nur Plattform und Kanal - der Token wird beim Verbinden aus dem
+Tresor gelesen. Wird ein Konto entfernt, verschwindet auch sein
+Tresor-Eintrag.
+
+Erfasste Engagement-Events (Follows, Abos, Spenden, Raids) erscheinen in
+derselben Liste und zusätzlich im **kombinierten Alerts-Dock** neben dem
+Chat - eine gemeinsame Live-Liste für alle Plattformen. Details: die
+versionierte
+[Chat-Dock-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/twitch-chat.md)
+und die
+[Alerts-Ingest-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/alerts-ingest.md).
+
+Last reviewed: 2026-09-15
 Verwandt: [Discord-Setup](Discord-Setup-de) — Rich-Presence-Status mit den im
 Installationsordner mitgelieferten `discord/`-Dateien.

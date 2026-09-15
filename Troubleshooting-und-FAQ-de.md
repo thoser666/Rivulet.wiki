@@ -21,4 +21,5 @@ Details enthält die [Update-Dokumentation](https://github.com/thoser666/Rivulet
 ## Fehler melden
 
 Version, Betriebssystem, Schritte und anonymisierte Logs beifügen. Stream-Keys,
-Tokens, private Pfade und persönliche Fenstertitel vorher entfernen.
+Tokens, private Pfade und persönliche Fenstertitel vorher entfernen
+(Chat-Tokens liegen im System-Tresor und sind in Logs ohnehin nicht enthalten).
