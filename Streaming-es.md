@@ -45,7 +45,23 @@ documentacion versionada del
 y de la
 [ingesta de alertas](https://github.com/thoser666/Rivulet/blob/develop/docs/alerts-ingest.md).
 
-Last reviewed: 2026-09-15
+## Pista VOD (audio de grabación con copyright seguro)
+
+La vista **Stream** ofrece una sección plegable **Pista VOD**. Activa
+**VOD-Track aktivieren (dritte Audiospur in der lokalen Aufnahme)** y
+**VOD-Track in die Aufzeichnungsdatei aufnehmen** para dar a la grabación
+local una rama de audio independiente mientras el directo se mantiene
+limpio - útil para música que puede permanecer en la grabación pero no
+transmitirse. La rama de grabación solo existe cuando ambas opciones están
+activadas, y el cambio se aplica a partir del próximo inicio de sesión.
+
+Mientras la pista está activa, la etapa de mux FLV del directo lleva un
+marcador `Rivulet-ivod` en su onMetaData, de modo que las herramientas
+posteriores pueden reconocer la sesión marcada. Detalles: la documentación
+versionada del
+[control de calidad de streaming M3](https://github.com/thoser666/Rivulet/blob/develop/docs/m3-streaming-quality-gate.md).
+
+Last reviewed: 2026-09-18
 Relacionado: [Discord-Setup](Discord-Setup-es) — estado de Rich Presence con
 los archivos `discord/` incluidos en la carpeta de instalación.
 

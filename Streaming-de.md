@@ -39,6 +39,21 @@ versionierte
 und die
 [Alerts-Ingest-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/alerts-ingest.md).
 
-Last reviewed: 2026-09-15
+## VOD-Track (urheberrechts-sichere Aufnahme-Audio)
+
+Der **Stream**-Bereich bietet einen aufklappbaren Abschnitt **VOD-Track**.
+Aktiviere **VOD-Track aktivieren (dritte Audiospur in der lokalen Aufnahme)**
+und **VOD-Track in die Aufzeichnungsdatei aufnehmen**, um der lokalen
+Aufnahme eine separate Audio-Branch zu geben, während der Live-Stream sauber
+bleibt - nützlich für Musik, die in der Aufnahme bleiben darf, aber nicht
+gestreamt werden darf. Die Aufnahme-Branch existiert nur, wenn beide Optionen
+aktiviert sind; die Änderung greift ab dem nächsten Sitzungsstart.
+
+Solange der Track aktiv ist, trägt die FLV-Streaming-Mux-Stufe einen
+passenden `Rivulet-ivod`-Marker im onMetaData, damit nachgelagerte Tools die
+markierte Sitzung erkennen. Details: die versionierte
+[M3-Streaming-Quality-Gate-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/m3-streaming-quality-gate.md).
+
+Last reviewed: 2026-09-18
 Verwandt: [Discord-Setup](Discord-Setup-de) — Rich-Presence-Status mit den im
 Installationsordner mitgelieferten `discord/`-Dateien.

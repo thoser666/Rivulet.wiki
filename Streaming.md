@@ -44,7 +44,22 @@ one live list for all platforms. Details: the versioned
 [Chat Dock documentation](https://github.com/thoser666/Rivulet/blob/develop/docs/twitch-chat.md)
 and [alerts-ingest documentation](https://github.com/thoser666/Rivulet/blob/develop/docs/alerts-ingest.md).
 
-Last reviewed: 2026-09-15
+## VOD track (copyright-safe recording audio)
+
+The **Stream** view offers a collapsible **VOD track** section. Enable
+**VOD-Track aktivieren (dritte Audiospur in der lokalen Aufnahme)** and
+**VOD-Track in die Aufzeichnungsdatei aufnehmen** to give your local
+recording a separate audio branch while the live stream stays clean - useful
+for music you may keep in the recording but must not stream. The recording
+branch only exists when both options are enabled, and the change applies
+from the next session start.
+
+While the track is active, the FLV streaming mux stage carries a matching
+`Rivulet-ivod` marker in its onMetaData, so downstream tools can recognize
+the marked session. Details: the versioned
+[M3 streaming quality gate](https://github.com/thoser666/Rivulet/blob/develop/docs/m3-streaming-quality-gate.md).
+
+Last reviewed: 2026-09-18
 ## Low-Latency-Protokolle
 
 SRT/RIST und WHIP/WebRTC befinden sich in der Integrationsphase. Die jeweiligen

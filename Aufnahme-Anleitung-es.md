@@ -20,6 +20,12 @@ En el **Mixer** selecciona audio del sistema y micrófono, revisa los niveles y
 ajusta el volumen. Los filtros que falten se muestran como aviso, no se
 descartan en silencio.
 
+Con una **pista VOD** activa en los ajustes de Stream, la grabación local
+obtiene una tercera pista de audio independiente mientras el directo se
+mantiene limpio - útil para música que puede permanecer en la grabación pero
+no transmitirse. El cambio se aplica a partir del próximo inicio de sesión.
+Detalles: [Streaming](Streaming-es).
+
 ## Overlay y Replay
 
 El overlay de temporizador/FPS muestra el tiempo de grabación y la tasa de
@@ -31,3 +37,6 @@ con el botón de la GUI o F12 como MP4 independiente.
 Con una vista previa en negro o congelada, actualiza primero la fuente y
 revisa los permisos. Después consulta el log del día; no publiques rutas
 privadas ni claves.
+
+Last reviewed: 2026-09-18
+
