@@ -38,6 +38,14 @@ on Linux, macOS Keychain). The account list and the config file only ever hold
 platform and channel - the token is read from the vault at connect time.
 Remove an account and its vault entry is deleted with it.
 
+**Stream info editor**: the dock also carries a shared **title** and
+**game/category** draft with an apply button per platform plus an
+**Apply to all** button. Each apply runs in the background and reports an
+honest per-platform outcome (Twitch via the Helix channel update with game
+lookup, Kick via the public channels endpoint with category lookup, YouTube
+title via the Data API) - a failure on one platform never blocks the others.
+Tokens are read from the credential vault at apply time only.
+
 Captured engagement events (follows, subs, donations, raids) appear in the
 same list and additionally in the **combined alerts dock** beside the chat -
 one live list for all platforms. Details: the versioned

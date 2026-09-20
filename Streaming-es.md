@@ -37,6 +37,15 @@ y el archivo de configuracion solo contienen plataforma y canal - el token
 se lee de la bóveda al conectar. Al eliminar una cuenta se borra también su
 entrada en la bóveda.
 
+**Editor de informacion del stream**: el dock tambiñn ofrece un borrador
+compartido de **titulo** y **juego/categoria** con un botón de aplicar por
+plataforma y un botón **Aplicar a todos**. Cada aplicación se ejecuta en
+segundo plano y comunica un resultado honesto por plataforma (Twitch vía la
+actualización de canal de Helix con búsqueda del juego, Kick vía el
+endpoint público de canales con búsqueda de categoria, titulo de YouTube
+vía la Data API) - un fallo en una plataforma nunca bloquea a las demás.
+Los tokens se leen de la bóveda solo al aplicar.
+
 Los eventos de interacción capturados (follows, subs, donaciones, raids)
 aparecen en la misma lista y además en el **dock de alertas combinado**
 junto al chat - una lista en vivo para todas las plataformas. Detalles: la

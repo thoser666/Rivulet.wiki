@@ -31,6 +31,15 @@ enthalten nur Plattform und Kanal - der Token wird beim Verbinden aus dem
 Tresor gelesen. Wird ein Konto entfernt, verschwindet auch sein
 Tresor-Eintrag.
 
+**Stream-Info-Editor**: Das Dock bietet zusätzlich einen gemeinsamen
+Entwurf für **Titel** und **Spiel/Kategorie** mit einem
+Übernehmen-Button je Plattform plus **Auf alle anwenden**. Jede Anwendung
+läuft im Hintergrund und meldet ein ehrliches Ergebnis pro Plattform
+(Twitch über die Helix-Kanalaktualisierung inkl. Game-Lookup, Kick über
+den Public-Channels-Endpunkt inkl. Category-Lookup, YouTube-Titel über die
+Data API) - ein Fehler auf einer Plattform blockiert die anderen nie. Tokens
+werden nur beim Übernehmen aus dem Tresor gelesen.
+
 Erfasste Engagement-Events (Follows, Abos, Spenden, Raids) erscheinen in
 derselben Liste und zusätzlich im **kombinierten Alerts-Dock** neben dem
 Chat - eine gemeinsame Live-Liste für alle Plattformen. Details: die
