@@ -38,7 +38,10 @@ Das Plugin führt danach selbst den v5-Handshake aus: `Hello` → `Identify` (mi
 | Aufnahme Pause/Weiter | `PauseRecord` / `UnpauseRecord` | Knopfzustand folgt `RecordStateChanged` |
 | Stream Start/Stopp | `StartStream` / `StopStream` | oder `ToggleStream` als Umschalter |
 | Mute | `ToggleInputMute` | braucht den Input-Namen aus `GetInputList` |
-| Status-Icons | `GetRecordStatus` / `GetStreamStatus` | beim Verbinden und bei jedem Zustands-Event |
+| Replay speichern | `SaveReplayBuffer` | sichert den gepufferten Clip (optional mit explizitem Pfad) |
+| Replay Ein/Aus | `ToggleReplayBuffer` | Replay-Puffer aktivieren/deaktivieren |
+| Studio-Modus | `SetStudioModeEnabled` | unabhängige Vorschau-/Programm-Szenen |
+| Status-Icons | `GetRecordStatus` / `GetStreamStatus` / `GetReplayBufferStatus` | beim Verbinden und bei jedem Zustands-Event |
 
 Knöpfe zeigen die Realität: Zustandsänderungen, die du im Rivulet-Fenster machst (Aufnahme-Knopf, Mute im Mixer, Szenenwechsel), werden als v5-Events an alle verbundenen Decks gesendet — die Icons bleiben aktuell, ohne dass du das Deck anfasst. Requests, die nicht gelingen können, antworten ehrlich — z. B. liefert Stream-Start ohne konfigurierten Ingest Status `501` mit Kommentar statt pseudo-Erfolg.
 

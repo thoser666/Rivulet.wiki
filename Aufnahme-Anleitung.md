@@ -37,8 +37,9 @@ Tools" by BarRaider) connects directly: in Rivulet enable **Remote control**
 under **Settings → OBS WebSocket (Stream Deck)**, note port `4455` (default)
 and optionally set a password; in the plugin enter host `127.0.0.1`, the same
 port and the password, protocol version 5. Scene switching, record
-start/stop/pause, stream start/stop and mute work out of the box; button
-icons follow the events even when you change state in the Rivulet window.
+start/stop/pause, stream start/stop, mute, replay buffer save/toggle and
+studio mode work out of the box; button icons follow the events even when
+you change state in the Rivulet window.
 The server listens on this machine only. The official Elgato "OBS Studio"
 plugins are internal OBS plugins and do not use obs-websocket. Details: the
 versioned

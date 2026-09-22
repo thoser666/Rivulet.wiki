@@ -29,9 +29,9 @@ des Stream-Deck-Oekosystems. Ein Plugin, das obs-websocket v5 spricht (z. B.
 **Settings → OBS WebSocket (Stream Deck)** den **Remote control** aktivieren,
 Port `4455` (Standard) und optional ein Passwort setzen; im Plugin Host
 `127.0.0.1`, denselben Port und das Passwort eintragen, Protokollversion 5.
-Szenen wechseln, Aufnahme Start/Stopp/Pause, Stream Start/Stopp und Mute
-funktionieren sofort; Knopf-Icons folgen den Events auch bei Aenderungen im
-Rivulet-Fenster. Der Server lauscht nur auf diesem Rechner. Die offiziellen
+Szenen wechseln, Aufnahme Start/Stopp/Pause, Stream Start/Stopp, Mute,
+Replay-Puffer speichern/umschalten und Studio-Modus funktionieren sofort;
+Knopf-Icons folgen den Events auch bei Aenderungen im Rivulet-Fenster. Der Server lauscht nur auf diesem Rechner. Die offiziellen
 „OBS Studio“-Plugins von Elgato sind interne OBS-Plugins und nutzen
 obs-websocket nicht. Details: die versionierte
 [obs-websocket-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/obs-websocket.md)

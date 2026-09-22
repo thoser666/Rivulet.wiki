@@ -38,7 +38,10 @@ The plugin then performs the v5 handshake on its own: `Hello` → `Identify` (wi
 | Record pause/unpause | `PauseRecord` / `UnpauseRecord` | button state follows `RecordStateChanged` |
 | Stream start/stop | `StartStream` / `StopStream` | or `ToggleStream` as a single toggle button |
 | Mute | `ToggleInputMute` | needs the input name from `GetInputList` |
-| Status icons | `GetRecordStatus` / `GetStreamStatus` | read on connect and on every state event |
+| Replay Save | `SaveReplayBuffer` | saves the buffered clip (optionally with an explicit path) |
+| Replay On/Off | `ToggleReplayBuffer` | enable/disable the replay buffer |
+| Studio Mode | `SetStudioModeEnabled` | independent preview/program scenes |
+| Status icons | `GetRecordStatus` / `GetStreamStatus` / `GetReplayBufferStatus` | read on connect and on every state event |
 
 Buttons reflect reality: state changes you make in the Rivulet window (record button, mixer mute, scene switch) are broadcast as v5 events to every connected deck, so the icons stay current without touching the deck. Requests that cannot succeed answer honestly — e.g. starting a stream without an ingest configured returns status `501` with a comment instead of pretending success.
 

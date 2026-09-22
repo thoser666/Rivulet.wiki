@@ -41,9 +41,9 @@ del ecosistema Stream Deck. Un plugin que hable obs-websocket v5 (p. ej.
 puerto `4455` (por defecto) y define opcionalmente una contraseña; en el
 plugin introduce el host `127.0.0.1`, el mismo puerto y la contraseña,
 versión de protocolo 5. Cambiar escenas, iniciar/detener/pausar la grabación,
-iniciar/detener la emisión y silenciar funcionan de inmediato; los iconos de
-los botones siguen los eventos incluso cuando cambias el estado en la
-ventana de Rivulet. El servidor escucha solo en esta máquina. Los plugins
+iniciar/detener la emisión, silenciar, guardar/activar el búfer de replay y
+el modo estudio funcionan de inmediato; los iconos de los botones siguen los
+eventos incluso cuando cambias el estado en la ventana de Rivulet. El servidor escucha solo en esta máquina. Los plugins
 oficiales "OBS Studio" de Elgato son plugins internos de OBS y no usan
 obs-websocket. Detalles: la documentación versionada de
 [obs-websocket](https://github.com/thoser666/Rivulet/blob/develop/docs/obs-websocket.md)

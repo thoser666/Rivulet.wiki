@@ -38,7 +38,10 @@ El plugin realiza entonces el handshake v5 por sí mismo: `Hello` → `Identify`
 | Pausa/reanudar grabación | `PauseRecord` / `UnpauseRecord` | el estado del botón sigue a `RecordStateChanged` |
 | Emisión iniciar/detener | `StartStream` / `StopStream` | o `ToggleStream` como botón único |
 | Silenciar | `ToggleInputMute` | necesita el nombre del input de `GetInputList` |
-| Iconos de estado | `GetRecordStatus` / `GetStreamStatus` | se leen al conectar y en cada evento de estado |
+| Guardar replay | `SaveReplayBuffer` | guarda el clip en búfer (opcionalmente con ruta explícita) |
+| Replay on/off | `ToggleReplayBuffer` | activar/desactivar el búfer de replay |
+| Modo estudio | `SetStudioModeEnabled` | escenas de vista previa/programa independientes |
+| Iconos de estado | `GetRecordStatus` / `GetStreamStatus` / `GetReplayBufferStatus` | se leen al conectar y en cada evento de estado |
 
 Los botones reflejan la realidad: los cambios de estado que haces en la ventana de Rivulet (botón de grabación, mute del mezclador, cambio de escena) se difunden como eventos v5 a todos los decks conectados, así que los iconos se mantienen al día sin tocar el deck. Las peticiones que no pueden tener éxito responden con honestidad — p. ej. iniciar la emisión sin ingest configurado devuelve el estado `501` con un comentario en lugar de simular éxito.
 
