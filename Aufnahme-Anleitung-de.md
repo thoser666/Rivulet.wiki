@@ -21,9 +21,25 @@ Live-Stream sauber bleibt. Aktiv ist die Spur nur, wenn beide Optionen
 gesetzt sind; die Änderung greift ab dem nächsten Sitzungsstart. Details:
 [Streaming](Streaming-de).
 
+## Fernsteuerung per Stream Deck
+
+Rivulet spricht **OBS WebSocket v5** - dasselbe Protokoll wie die OBS-Plugins
+des Stream-Deck-Oekosystems. Ein Plugin, das obs-websocket v5 spricht (z. B.
+„OBS Tools“ von BarRaider), verbindet sich direkt: In Rivulet unter
+**Settings → OBS WebSocket (Stream Deck)** den **Remote control** aktivieren,
+Port `4455` (Standard) und optional ein Passwort setzen; im Plugin Host
+`127.0.0.1`, denselben Port und das Passwort eintragen, Protokollversion 5.
+Szenen wechseln, Aufnahme Start/Stopp/Pause, Stream Start/Stopp und Mute
+funktionieren sofort; Knopf-Icons folgen den Events auch bei Aenderungen im
+Rivulet-Fenster. Der Server lauscht nur auf diesem Rechner. Die offiziellen
+„OBS Studio“-Plugins von Elgato sind interne OBS-Plugins und nutzen
+obs-websocket nicht. Details: die versionierte
+[obs-websocket-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/obs-websocket.md)
+und die Wiki-Seite [Stream Deck](Stream-Deck-de).
+
 ## Fehlerbehebung
 
 Bei einer leeren Vorschau Berechtigungen, sichtbare Fenster und den aktuellen
 Logeintrag prüfen. Siehe auch die [Update- und Diagnose-Doku](https://github.com/thoser666/Rivulet/blob/develop/docs/user-guide.md).
 
-Last reviewed: 2026-09-18
+Last reviewed: 2026-09-22
