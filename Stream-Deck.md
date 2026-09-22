@@ -65,4 +65,4 @@ Rivulet's server speaks the v5 wire names exactly (`StartRecord`, `ToggleStream`
 
 Last reviewed: 2026-09-22
 
-Verwandt: [Streaming](Streaming) — Live-Streaming einrichten · [Troubleshooting und FAQ](Troubleshooting-und-FAQ)
+Related: [Streaming](Streaming) — set up live streaming · [Troubleshooting and FAQ](Troubleshooting-und-FAQ)
